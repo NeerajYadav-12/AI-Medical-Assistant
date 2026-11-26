@@ -1,7 +1,7 @@
 from pinecone import Pinecone, ServerlessSpec
 import os
 
-pc = Pinecone(api_key="pcsk_vRV2m_QJGuzpk5kidpocGjiuwaVpYjRGvNKAQ7ZNqGmteS9epkiR4AtDaFvevYNLuGbDk")
+pc = Pinecone(api_key=os.getenv('PINECONE_API_KEY')
 
 index_name = "medical-index"
 
