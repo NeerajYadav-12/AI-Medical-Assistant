@@ -1,0 +1,23 @@
+# Git
+.git
+.gitignore
+
+# Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Data and Logs (We don't want raw PDFs or local logs in the container code)
+data/
+logs/
+
+# Local Environment variables
+.env
